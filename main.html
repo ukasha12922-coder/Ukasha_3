@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <style>
+      .sidebar {
+    width: 200px;
+    height: 100%;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    background-color: dimgray;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.sidebar_nav {
+    display: flex;
+    flex-direction: column;
+}
+.sidebar_list {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+.sidebar_link {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    display: block;
+    border-radius: 4px;
+    font-size: large;    
+}
+.loginbutton {
+    color: white;
+    background-color: black;
+    border: 2px solid gray;
+    border-radius: 5px ;
+    cursor: pointer;
+}
+.signupbutton {
+    color: white;
+    background-color: black;
+    border: 2px solid gray;
+    border-radius: 5px;
+    cursor: pointer;
+}
+main {
+    margin-left: 250px;
+}
+    </style>
+    <body>
+     <aside class="sidebar">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-cXkB1CQnipIXcy26TZf0MSWfalt_TY0Gsw&s" alt="logo" width="170px" height="170px">
+        <nav class="sidebar_nav">
+           <ul class="sisdebar_list">
+            <li><a href="index.html" class="sidebar_links">Index</a></li>
+            <li><a href="about.html" class="sidebar_links">About</a></li>
+            <li><a href="contact.html" class="sidebar_links">Contact</a></li>
+            <button class="loginbutton">Log In</button>
+            <button class="signupbutton">Sign Up </button>
+
+           </ul>
+        </nav>
+    </aside>
+     <main>
+        <h1>Sidebar</h1>
+        <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero soluta sint quisquam, dignissimos molestiae veritatis labore blanditiis, temporibus similique illo eos magni iure saepe vitae? Aliquid laborum repellat vel ipsum.</P>
+     </main>
+    </body>
+</html>
